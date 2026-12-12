@@ -6,9 +6,10 @@ Pinned versions:
   - the key is K (the `operation_key` argument);
   - the run id is `caller:<X-Caller-Id>`, the caller identity header (see "Run id" below).
 - **Call4Agents:** the `call4agents` Python package, run from source at commit 9ea004e of its public repository. The version string there is 0.8.0, but the commit is 26 commits after the v0.8.0 tag (the PyPI 0.8.0 release), and the PyPI wheel was not used. The library changes between the tag and 9ea004e are:
-  - an experimental `attempt()` API, not used here;
-  - a warning when the record file is missing but its secret file is still there;
-  - opening an existing record no longer writes its format row.
+  - an experimental `attempt()` API: the tool here does not call it, but the effect wrapper now sets the attempt number it reads on every run;
+  - opening an existing record no longer writes its format row (this runs at every server start, including the restart);
+  - a warning when the record file is missing but its secret file is still there (checked at start; it did not fire);
+  - a change to the `scan` command, not used here.
 - **Environment:** Windows 10 Pro 10.0.19045; Python 3.12.10; mcp 1.30.0; requests 2.34.2.
 
 Timeline (UTC):
