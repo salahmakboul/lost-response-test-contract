@@ -1,4 +1,4 @@
-# Run notes: Call4Agents 0.8.0, example MCP server, A5 across a restart
+# Run notes: Call4Agents at 9ea004e, example MCP server, A5 across a restart
 
 Pinned versions:
 - **Contract and driver:** zambodotdev/lost-response-test-contract at a57532d. CONTRACT.md and the driver are unchanged. This run adds the `call4agents` adapter, its two configs, an A5 probe (`fixtures/harness/a5_probe_call4agents.py`) and the example server (`fixtures/call4agents-provider/`).

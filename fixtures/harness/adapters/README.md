@@ -120,6 +120,6 @@ as raw outputs, not summaries:
   effects SQLite file, one row per real execution, read directly.
   `--no-c4a` on the server gives the negative control. Configs:
   ../config.call4agents*.json; A5 probe: ../a5_probe_call4agents.py;
-  run: ../../../runs/2026-12-10-call4agents-0.8.0-restart-1/.
+  run: ../../../runs/2026-12-10-call4agents-9ea004e-restart-1/.
 - `stub.py`: the copyable template. It implements nothing.
 - `base.py`: the contract itself, as an abstract base class.
